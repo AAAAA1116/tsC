@@ -1,0 +1,66 @@
+数据文件: C:\Users\Administrator\Desktop\统赛C\附件1：样例数据.xlsx
+样本量 n=1000
+模型: BMI ~ 痰湿质 + 年龄组+性别
+      高血脂症二分类标签 ~ 痰湿质 + BMI + 年龄组+性别
+
+path a (X→M):     a = -0.000432
+path b (M→Y|X):  b = 0.019392
+path c' (X→Y|M): c' = -0.000944
+间接效应 ab:      ab = -0.000008
+Bootstrap 95% CI for ab: [-0.000412, 0.000270]
+Bootstrap 双侧 p(间接): p = 0.877333
+
+总效应 c (X→Y):   c = -0.000952
+Bootstrap 95% CI for c: [-0.008799, 0.006723]
+Bootstrap 双侧 p(总效应): p = 0.827333
+
+Bootstrap 失败率: 0.0000%
+
+--- OLS: M ~ X (+C) ---
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      y   R-squared:                       0.004
+Model:                            OLS   Adj. R-squared:                  0.001
+Method:                 Least Squares   F-statistic:                     1.214
+Date:                Wed, 06 May 2026   Prob (F-statistic):              0.303
+Time:                        20:03:29   Log-Likelihood:                -2494.4
+No. Observations:                1000   AIC:                             4997.
+Df Residuals:                     996   BIC:                             5016.
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         22.3345      0.276     81.016      0.000      21.794      22.875
+x1            -0.0004      0.005     -0.094      0.926      -0.010       0.009
+x2            -0.1249      0.067     -1.877      0.061      -0.255       0.006
+x3            -0.0504      0.186     -0.271      0.786      -0.415       0.314
+==============================================================================
+Omnibus:                        6.304   Durbin-Watson:                   1.945
+Prob(Omnibus):                  0.043   Jarque-Bera (JB):                6.987
+Skew:                          -0.116   Prob(JB):                       0.0304
+Kurtosis:                       3.337   Cond. No.                         121.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+--- Logit: Y ~ X + M (+C) ---
+                           Logit Regression Results                           
+==============================================================================
+Dep. Variable:                      y   No. Observations:                 1000
+Model:                          Logit   Df Residuals:                      995
+Method:                           MLE   Df Model:                            4
+Date:                Wed, 06 May 2026   Pseudo R-squ.:                0.002643
+Time:                        20:03:29   Log-Likelihood:                -508.61
+converged:                       True   LL-Null:                       -509.95
+Covariance Type:            nonrobust   LLR p-value:                    0.6100
+==============================================================================
+                 coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          1.1845      0.636      1.862      0.063      -0.063       2.432
+x1            -0.0009      0.004     -0.243      0.808      -0.009       0.007
+x2             0.0194      0.027      0.729      0.466      -0.033       0.072
+x3            -0.0778      0.056     -1.388      0.165      -0.188       0.032
+x4            -0.0071      0.156     -0.046      0.964      -0.314       0.300
+==============================================================================

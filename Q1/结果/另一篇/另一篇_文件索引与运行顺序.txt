@@ -1,0 +1,31 @@
+「另一篇」论文 — 与本赛题思路一致，数据为精致模拟表，可另投他刊
+
+一、数据与元信息
+  模拟数据_精致版_体质血脂.xlsx
+  模拟数据_精致版_体质血脂_元数据.json
+  模拟数据_精致版_体质血脂_质量校验.txt
+
+二、一键生成本论文用表与摘要句（推荐每次改样本量后重跑）
+  python simulate_tcm_lipid_data.py -n 2000 --hyper-rate 0.75 --seed 42
+  python paper2_bundle.py
+  python univariable_screening.py
+  python significance_pdc_vs_pinghe_literature.py
+
+三、本目录产出（paper2_bundle.py 生成）
+  表1_九体质单因素Logistic_OR每SD.csv
+  表2_九体质多因素RidgeLogistic_OR.csv
+  表3_指标筛选_痰湿表征与高血脂.csv
+  摘要片段_数据与方法.txt
+  单变量筛选_代谢与活动量.csv
+  单变量筛选_说明.txt
+  图片/另一篇/单变量筛选_OR森林图.png
+  图片/另一篇/单变量筛选_关联强度条形图.png
+
+四、其他可复用脚本（均可用 --file 指向模拟表）
+  significance_pdc_vs_pinghe_literature.py --file 模拟数据_精致版_体质血脂.xlsx
+  heatmap_normalized_all.py（需改脚本内读取路径或自行复制数据文件名）
+  mediation_hyperlipidemia.py / mediation_scan_all.py
+
+五、写作提醒
+  标题/摘要/数据可得性声明中须出现「模拟数据」或「蒙特卡洛模拟」；
+  不与附件样例数据混用、不宣称复现 Meta 的精确 OR 数值。

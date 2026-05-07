@@ -1,0 +1,20 @@
+{
+  "generator": "simulate_tcm_lipid_data.py refined",
+  "params": {
+    "n": 2000,
+    "seed": 42,
+    "or_tanshi_logit": 0.85,
+    "hyper_rate_target": 0.75,
+    "label_noise": 0.015,
+    "tc_thr": 5.2,
+    "tg_thr": 1.7,
+    "ldl_thr": 3.4,
+    "hdl_male": 1.0,
+    "hdl_female": 1.3
+  },
+  "lipid_scale_calibrated": 4.9999999911524355,
+  "lipid_shift_calibrated": 1.9786187374033037,
+  "marginal_hyperlipidemia": 0.7525,
+  "spearman_tanshi_hyperlipid": 0.6390919792071155,
+  "rule_agreement_note": "高血脂 primarily from lab thresholds + small residual from constitution logit + label_noise"
+}
